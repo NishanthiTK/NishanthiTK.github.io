@@ -1,0 +1,681 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nishanthi T K | Professional Portfolio</title>
+
+    <meta name="description"
+          content="Nishanthi T K - Software Engineer, Data Analyst and AI/ML Enthusiast">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --bg: #080a0d;
+            --card: #12161b;
+            --text: #f5f5f5;
+            --muted: #a5aab3;
+            --green: #b5ff36;
+            --border: #292e35;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* NAVBAR */
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            position: sticky;
+            top: 0;
+            background: rgba(8,10,13,0.95);
+            z-index: 100;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: var(--green);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 28px;
+        }
+
+        .nav-links a {
+            color: var(--muted);
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--green);
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 70px 8%;
+            gap: 50px;
+        }
+
+        .hero-content {
+            max-width: 750px;
+        }
+
+        .status {
+            display: inline-block;
+            border: 1px solid var(--border);
+            padding: 8px 18px;
+            border-radius: 30px;
+            color: var(--green);
+            margin-bottom: 30px;
+        }
+
+        .hero h1 {
+            font-size: clamp(45px, 7vw, 85px);
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: var(--green);
+        }
+
+        .hero h2 {
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            color: var(--muted);
+            font-size: 17px;
+            margin-bottom: 30px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 13px 25px;
+            border-radius: 30px;
+            font-weight: bold;
+            border: 1px solid var(--green);
+            transition: 0.3s;
+        }
+
+        .primary {
+            background: var(--green);
+            color: #080a0d;
+        }
+
+        .btn:hover {
+            transform: translateY(-4px);
+        }
+
+        .secondary {
+            color: var(--green);
+        }
+
+        .hero-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 35px;
+            width: 300px;
+            text-align: center;
+        }
+
+        .profile-icon {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            background: #263321;
+            color: var(--green);
+            display: grid;
+            place-items: center;
+            font-size: 38px;
+            font-weight: bold;
+            margin: auto auto 20px;
+        }
+
+        .hero-card h3 {
+            font-size: 23px;
+        }
+
+        .hero-card p {
+            color: var(--muted);
+            margin: 8px 0;
+        }
+
+        .hero-card strong {
+            color: var(--green);
+        }
+
+        /* COMMON SECTIONS */
+
+        section {
+            padding: 85px 8%;
+        }
+
+        .section-title {
+            font-size: 38px;
+            margin-bottom: 35px;
+        }
+
+        .section-title span {
+            color: var(--green);
+        }
+
+        .about-text {
+            max-width: 900px;
+            color: var(--muted);
+            font-size: 17px;
+        }
+
+        /* SKILLS */
+
+        .skills-grid,
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-card,
+        .project-card,
+        .experience-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            padding: 25px;
+            border-radius: 15px;
+            transition: 0.3s;
+        }
+
+        .skill-card:hover,
+        .project-card:hover,
+        .experience-card:hover {
+            border-color: var(--green);
+            transform: translateY(-5px);
+        }
+
+        .skill-card h3,
+        .project-card h3 {
+            color: var(--green);
+            margin-bottom: 12px;
+        }
+
+        .skill-card p,
+        .project-card p,
+        .experience-card p {
+            color: var(--muted);
+        }
+
+        /* EXPERIENCE */
+
+        .experience-card {
+            max-width: 850px;
+        }
+
+        .experience-card h3 {
+            font-size: 25px;
+        }
+
+        .experience-card .date {
+            color: var(--green);
+            margin: 8px 0 15px;
+        }
+
+        .experience-card ul {
+            padding-left: 22px;
+            color: var(--muted);
+        }
+
+        /* PROJECTS */
+
+        .project-card {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .project-card a {
+            margin-top: auto;
+            padding-top: 20px;
+            color: var(--green);
+            font-weight: bold;
+        }
+
+        /* EDUCATION */
+
+        .education-card {
+            max-width: 850px;
+            background: var(--card);
+            border-left: 4px solid var(--green);
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        .education-card p {
+            color: var(--muted);
+        }
+
+        /* CONTACT */
+
+        .contact-box {
+            text-align: center;
+            background: var(--card);
+            padding: 50px 25px;
+            border-radius: 20px;
+            border: 1px solid var(--border);
+        }
+
+        .contact-box p {
+            color: var(--muted);
+            margin: 15px 0 25px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: var(--muted);
+            border-top: 1px solid var(--border);
+        }
+
+        footer span {
+            color: var(--green);
+        }
+
+        /* MOBILE */
+
+        @media(max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .nav-links {
+                gap: 14px;
+                flex-wrap: wrap;
+                justify-content: center;
+                font-size: 13px;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding-top: 55px;
+            }
+
+            .buttons {
+                justify-content: center;
+            }
+
+            .hero-card {
+                width: 100%;
+                max-width: 350px;
+            }
+
+            section {
+                padding: 60px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <div class="logo">NT<span>.</span></div>
+
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+
+    <header class="hero">
+
+        <div class="hero-content">
+
+            <div class="status">
+                ● Open to new opportunities
+            </div>
+
+            <h1>
+                Nishanthi <span>T K</span>
+            </h1>
+
+            <h2>
+                Software Engineer | Data Analyst | AI/ML Enthusiast
+            </h2>
+
+            <p>
+                I am a Software Engineer with 3+ years of experience
+                in enterprise application development using C#,
+                .NET and SQL. I am also developing my expertise
+                in Python, Data Analytics, Power BI, Tableau and
+                Machine Learning.
+                <br><br>
+                I enjoy building scalable applications, transforming
+                data into meaningful insights and creating intelligent
+                solutions to real-world problems.
+            </p>
+
+            <div class="buttons">
+                <a href="#projects" class="btn primary">
+                    View Projects ↗
+                </a>
+
+                <a href="#contact" class="btn secondary">
+                    Contact Me
+                </a>
+            </div>
+
+        </div>
+
+        <div class="hero-card">
+
+            <div class="profile-icon">NT</div>
+
+            <h3>Nishanthi T K</h3>
+
+            <p>Software Engineer</p>
+
+            <p><strong>3+ Years Experience</strong></p>
+
+            <p>Chennai, India</p>
+
+            <p>Software | Data | AI/ML</p>
+
+        </div>
+
+    </header>
+
+    <!-- ABOUT -->
+
+    <section id="about">
+
+        <h2 class="section-title">
+            About <span>Me</span>
+        </h2>
+
+        <p class="about-text">
+            I am a passionate Software Engineer at Lionbridge
+            Technologies with over 3 years of experience in
+            enterprise software development.
+
+            My professional experience includes application
+            development, SQL database operations, debugging,
+            troubleshooting and defect resolution.
+
+            Currently, I am pursuing a Master's program in
+            Data Science with AI, strengthening my skills in
+            Python, Data Analytics, Data Visualization and
+            Machine Learning.
+
+            My goal is to combine software engineering and
+            data science to develop impactful technology solutions.
+        </p>
+
+    </section>
+
+    <!-- SKILLS -->
+
+    <section id="skills">
+
+        <h2 class="section-title">
+            Technical <span>Skills</span>
+        </h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>Programming</h3>
+                <p>Python, C#, SQL, JavaScript</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Frameworks</h3>
+                <p>.NET, AngularJS</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Data Analytics</h3>
+                <p>Pandas, NumPy, Excel, Data Analysis</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Visualization</h3>
+                <p>Power BI, Tableau, Matplotlib</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Machine Learning</h3>
+                <p>Scikit-learn, Regression, Classification</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Tools & Database</h3>
+                <p>MySQL, Git, Jira, VS Code, Jupyter Notebook</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- EXPERIENCE -->
+
+    <section id="experience">
+
+        <h2 class="section-title">
+            Professional <span>Experience</span>
+        </h2>
+
+        <div class="experience-card">
+
+            <h3>Lionbridge Technologies</h3>
+
+            <div class="date">
+                Software Engineer | August 2023 – Present
+            </div>
+
+            <ul>
+                <li>Work on enterprise application development
+                    and maintenance.</li>
+
+                <li>Develop and troubleshoot applications
+                    using C# and .NET.</li>
+
+                <li>Perform SQL queries and database validation.</li>
+
+                <li>Investigate software defects and support
+                    issue resolution.</li>
+
+                <li>Collaborate with cross-functional teams
+                    in Agile environments.</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+
+        <h2 class="section-title">
+            Featured <span>Projects</span>
+        </h2>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <h3>DMart Sales Dashboard</h3>
+                <p>
+                    An interactive Power BI dashboard for
+                    retail sales analysis, customer insights
+                    and operational performance.
+                </p>
+                <a href="https://github.com/NishanthiTK/dmart-sales-powerbi-dashboard"
+                   target="_blank">
+                    View Project ↗
+                </a>
+            </div>
+
+            <div class="project-card">
+                <h3>Travel & Tourism Recommendation</h3>
+                <p>
+                    A machine learning project using
+                    recommendation techniques and predictive
+                    models to support tourism decisions.
+                </p>
+                <a href="https://github.com/NishanthiTK/Travel-Tourism-Recommendation-System"
+                   target="_blank">
+                    View Project ↗
+                </a>
+            </div>
+
+            <div class="project-card">
+                <h3>Smart EV Charging Analytics</h3>
+                <p>
+                    An analytics project focused on
+                    electric vehicle charging network
+                    insights and data analysis.
+                </p>
+                <a href="https://github.com/NishanthiTK/smart-ev-charging-network-analytics"
+                   target="_blank">
+                    View Project ↗
+                </a>
+            </div>
+
+            <div class="project-card">
+                <h3>House Price Analysis</h3>
+                <p>
+                    A data analysis project exploring
+                    housing prices and identifying
+                    important pricing factors.
+                </p>
+                <a href="https://github.com/NishanthiTK/House-Price-Analysis"
+                   target="_blank">
+                    View Project ↗
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- EDUCATION -->
+
+    <section id="education">
+
+        <h2 class="section-title">
+            Education <span>& Learning</span>
+        </h2>
+
+        <div class="education-card">
+            <h3>Master's in Data Science with AI</h3>
+            <p>IT Vedant | Pursuing</p>
+        </div>
+
+        <div class="education-card">
+            <h3>Professional Software Development Experience</h3>
+            <p>Enterprise application development and technical experience</p>
+        </div>
+
+    </section>
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+
+        <div class="contact-box">
+
+            <h2 class="section-title">
+                Let's <span>Connect</span>
+            </h2>
+
+            <p>
+                I am interested in Software Development,
+                Data Analytics, Python and AI/ML opportunities.
+                Let's connect and explore possibilities.
+            </p>
+
+            <div class="buttons" style="justify-content:center">
+
+                <a href="https://github.com/NishanthiTK"
+                   target="_blank" class="btn primary">
+                    GitHub
+                </a>
+
+                <a href="https://www.linkedin.com/in/nishanthi-tk-0095a720b/"
+                   target="_blank" class="btn secondary">
+                    LinkedIn
+                </a>
+
+                <a href="mailto:YOUR_EMAIL@gmail.com"
+                   class="btn secondary">
+                    Email Me
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+        © 2026 Nishanthi T K.
+        Designed with <span>♥</span> and passion.
+    </footer>
+
+    <script>
+        // Display a welcome message in the browser console
+        console.log("Welcome to Nishanthi's Portfolio!");
+    </script>
+
+</body>
+</html>
