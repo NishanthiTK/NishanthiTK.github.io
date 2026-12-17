@@ -396,6 +396,37 @@
                 padding: 60px 6%;
             }
         }
+        
+.contact-box form {
+    max-width: 550px;
+    margin: 25px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-box input,
+.contact-box textarea {
+    width: 100%;
+    padding: 15px;
+    background: #080a0d;
+    color: white;
+    border: 1px solid #292e35;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-box input:focus,
+.contact-box textarea:focus {
+    outline: 1px solid #b5ff36;
+    border-color: #b5ff36;
+}
+
+.contact-box button {
+    cursor: pointer;
+    font-size: 15px;
+}
+
     </style>
 </head>
 
@@ -757,50 +788,64 @@
 </section>
 
 
-    <!-- CONTACT -->
+    
+<!-- CONTACT -->
 
-    <section id="contact">
+<section id="contact">
 
-        <div class="contact-box">
+    <div class="contact-box">
 
-            <h2 class="section-title">
-                Let's <span>Connect</span>
-            </h2>
+        <h2 class="section-title">
+            Let's <span>Connect</span>
+        </h2>
 
-            <p>
-                I am interested in Software Development,
-                Data Analytics, Python and AI/ML opportunities.
-                Let's connect and explore possibilities.
-            </p>
+        <p>
+            Have an opportunity or project in mind?
+            I'd love to hear from you.
+        </p>
 
-            <div class="buttons" style="justify-content:center">
+        <form action="https://formsubmit.co/YOUR_EMAIL@gmail.com"
+              method="POST">
 
-                <a href="https://github.com/NishanthiTK"
-                   target="_blank" class="btn primary">
-                    GitHub
-                </a>
+            <input type="hidden" name="_subject"
+                   value="New Portfolio Contact">
 
-                
-<a href="https://www.linkedin.com/in/nishanthi-tk-0095a720b/"
-   class="btn secondary"
-   target="_blank"
-   rel="noopener noreferrer">
-    LinkedIn ↗
-</a>
+            <input type="hidden" name="_captcha"
+                   value="true">
 
-<a href="https://github.com/NishanthiTK"
-   class="btn secondary"
-   target="_blank"
-   rel="noopener noreferrer">
-    GitHub ↗
-</a>
+            <input type="hidden" name="_template"
+                   value="table">
 
+            <input type="text"
+                   name="name"
+                   placeholder="Your Name"
+                   required>
 
-            </div>
+            <input type="email"
+                   name="email"
+                   placeholder="Your Email"
+                   required>
 
-        </div>
+            <input type="text"
+                   name="subject"
+                   placeholder="Subject"
+                   required>
 
-    </section>
+            <textarea name="message"
+                      placeholder="Your Message"
+                      rows="5"
+                      required></textarea>
+
+            <button type="submit" class="btn primary">
+                Send Message ↗
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
 
     <!-- FOOTER -->
 
