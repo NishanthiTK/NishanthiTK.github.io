@@ -251,23 +251,46 @@
 
         /* EXPERIENCE */
 
-        .experience-card {
-            max-width: 850px;
-        }
+        
+.timeline-dot {
+    color: #b5ff36;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
 
-        .experience-card h3 {
-            font-size: 25px;
-        }
+.experience-card {
+    position: relative;
+    border-left: 3px solid #b5ff36;
+    padding: 30px;
+    background: #12161b;
+    border-radius: 12px;
+}
 
-        .experience-card .date {
-            color: var(--green);
-            margin: 8px 0 15px;
-        }
+.experience-card ul {
+    padding-left: 22px;
+    margin-top: 15px;
+}
 
-        .experience-card ul {
-            padding-left: 22px;
-            color: var(--muted);
-        }
+.experience-card li {
+    margin-bottom: 10px;
+    color: #a5aab3;
+}
+
+.experience-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.experience-tags span {
+    background: #263321;
+    color: #b5ff36;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
 
         /* PROJECTS */
 
@@ -546,41 +569,49 @@
     </div>
 </section>
 
-    <!-- EXPERIENCE -->
+   
+<!-- EXPERIENCE -->
 
-    <section id="experience">
+<section id="experience">
 
-        <h2 class="section-title">
-            Professional <span>Experience</span>
-        </h2>
+    <h2 class="section-title">
+        Professional <span>Experience</span>
+    </h2>
 
-        <div class="experience-card">
+    <div class="experience-card">
 
-            <h3>Lionbridge Technologies</h3>
+        <div class="timeline-dot">●</div>
 
-            <div class="date">
-                Software Engineer | August 2023 – Present
-            </div>
+        <h3>Lionbridge Technologies</h3>
 
-            <ul>
-                <li>Work on enterprise application development
-                    and maintenance.</li>
-
-                <li>Develop and troubleshoot applications
-                    using C# and .NET.</li>
-
-                <li>Perform SQL queries and database validation.</li>
-
-                <li>Investigate software defects and support
-                    issue resolution.</li>
-
-                <li>Collaborate with cross-functional teams
-                    in Agile environments.</li>
-            </ul>
-
+        <div class="date">
+            Software Engineer | August 2023 – Present
         </div>
 
-    </section>
+        <p>
+            Working on enterprise application development,
+            maintenance and technical troubleshooting.
+        </p>
+
+        <ul>
+            <li>Develop and maintain enterprise applications using C# and .NET.</li>
+            <li>Work with SQL queries and database validation.</li>
+            <li>Investigate software defects and perform root cause analysis.</li>
+            <li>Perform functional testing and support defect resolution.</li>
+            <li>Collaborate with cross-functional teams in Agile environments.</li>
+        </ul>
+
+        <div class="experience-tags">
+            <span>C#</span>
+            <span>.NET</span>
+            <span>SQL</span>
+            <span>Agile</span>
+            <span>Jira</span>
+        </div>
+
+    </div>
+
+</section>
 
     <!-- PROJECTS -->
 
