@@ -78,6 +78,201 @@
 
         /* HERO */
 
+        
+/* PREMIUM ANIMATED PROFILE CARD */
+
+.profile-card {
+    position: relative;
+    width: 100%;
+    max-width: 350px;
+    padding: 38px 28px;
+
+    text-align: center;
+
+    background: linear-gradient(
+        145deg,
+        #171d20,
+        #0d1115
+    );
+
+    border: 1px solid rgba(181, 255, 54, 0.25);
+    border-radius: 24px;
+
+    overflow: hidden;
+
+    animation: profileFloat 4s ease-in-out infinite;
+
+    transition: all 0.4s ease;
+}
+
+/* FLOATING ANIMATION */
+
+@keyframes profileFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* HOVER EFFECT */
+
+.profile-card:hover {
+    transform: translateY(-8px) scale(1.02);
+
+    border-color: #b5ff36;
+
+    box-shadow:
+        0 15px 45px rgba(181, 255, 54, 0.13);
+}
+
+/* BACKGROUND GLOW */
+
+.profile-card-glow {
+    position: absolute;
+    width: 180px;
+    height: 180px;
+
+    top: -90px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    background: rgba(181, 255, 54, 0.12);
+    filter: blur(65px);
+
+    pointer-events: none;
+}
+
+/* AVATAR */
+
+.profile-avatar {
+    position: relative;
+
+    width: 105px;
+    height: 105px;
+
+    margin: 0 auto 22px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        #b5ff36,
+        #638d16
+    );
+
+    color: #101510;
+
+    font-size: 34px;
+    font-weight: 800;
+
+    box-shadow: 0 0 30px rgba(181, 255, 54, 0.2);
+}
+
+/* NAME */
+
+.profile-card h2 {
+    color: #ffffff;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+/* ROLE */
+
+.profile-role {
+    color: #aeb7c1;
+    font-size: 16px;
+    margin-bottom: 18px;
+}
+
+/* EXPERIENCE */
+
+.profile-experience {
+    display: inline-block;
+
+    color: #b5ff36;
+    background: rgba(181, 255, 54, 0.09);
+
+    padding: 9px 18px;
+    border-radius: 30px;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* DIVIDER */
+
+.profile-divider {
+    height: 1px;
+    background: #30373d;
+    margin: 25px 0;
+}
+
+/* LOCATION */
+
+.profile-info {
+    color: #d1d7de;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+/* SKILL TAGS */
+
+.profile-tags {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    margin-bottom: 24px;
+}
+
+.profile-tags span {
+    color: #c5d0b5;
+    background: #20272b;
+
+    border: 1px solid #343d40;
+    border-radius: 20px;
+
+    padding: 7px 12px;
+    font-size: 12px;
+}
+
+/* LINKEDIN BUTTON */
+
+.profile-link {
+    display: inline-block;
+
+    color: #b5ff36;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+.profile-link:hover {
+    color: #ffffff;
+    letter-spacing: 0.5px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .profile-card {
+        max-width: 100%;
+        animation: none;
+    }
+}
+
+
         .hero {
             min-height: 85vh;
             display: flex;
@@ -609,21 +804,46 @@
 </div>
         </div>
 
-        <div class="hero-card">
+       
+<div class="profile-card">
 
-            <div class="profile-icon">NT</div>
+    <div class="profile-card-glow"></div>
 
-            <h3>Nishanthi T K</h3>
+    <div class="profile-avatar">
+        NT
+    </div>
 
-            <p>Software Engineer</p>
+    <h2>Nishanthi T K</h2>
 
-            <p><strong>3+ Years Experience</strong></p>
+    <p class="profile-role">
+        Software Engineer
+    </p>
 
-            <p>Chennai, India</p>
+    <div class="profile-experience">
+        3+ Years Experience
+    </div>
 
-            <p>Software | Data | AI/ML</p>
+    <div class="profile-divider"></div>
 
-        </div>
+    <div class="profile-info">
+        <span>📍</span>
+        Chennai, India
+    </div>
+
+    <div class="profile-tags">
+        <span>Software</span>
+        <span>Data Analytics</span>
+        <span>AI/ML</span>
+    </div>
+
+    <a href="https://www.linkedin.com/in/nishanthi-tk-0095a720b/"
+       target="_blank"
+       class="profile-link">
+        Connect on LinkedIn ↗
+    </a>
+
+</div>
+
 
     </header>
 
