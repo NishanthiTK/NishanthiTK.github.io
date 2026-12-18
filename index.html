@@ -354,64 +354,99 @@
 }
 
         
-/* EDUCATION SECTION */
+
+/* PROFESSIONAL EDUCATION SECTION */
 
 .education-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 22px;
+    gap: 24px;
     max-width: 1200px;
-    margin: 35px auto 0;
-    align-items: stretch;
+    margin: 40px auto 0;
 }
 
 .education-card {
-    background: #12161b;
+    position: relative;
+    padding: 30px 26px;
+    min-height: 280px;
+    background: linear-gradient(145deg, #15191f, #101318);
     border: 1px solid #292e35;
-    border-radius: 18px;
-    padding: 25px;
-    min-height: 260px;
-    height: auto;
-    transition: all 0.3s ease;
-    cursor: pointer;
+    border-radius: 16px;
+    transition: all 0.35s ease;
+    overflow: hidden;
 }
 
-.education-card h3 {
-    font-size: 20px;
-    margin-bottom: 12px;
-}
-
-.education-card p {
-    line-height: 1.7;
-    margin-bottom: 10px;
-}
-
-.education-icon {
-    font-size: 32px;
-    margin-bottom: 15px;
-    transition: transform 0.3s ease;
-}
-
-.education-status {
-    display: inline-block;
-    color: #b5ff36;
-    font-size: 14px;
-    margin-top: 8px;
+.education-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: #b5ff36;
+    transition: width 0.35s ease;
 }
 
 .education-card:hover {
-    transform: translateY(-8px);
-    border-color: #b5ff36;
-    box-shadow: 0 10px 25px rgba(181, 255, 54, 0.18);
+    transform: translateY(-7px);
+    border-color: rgba(181, 255, 54, 0.65);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
 }
 
-.education-card:hover .education-icon {
-    transform: scale(1.15);
+.education-card:hover::before {
+    width: 100%;
 }
 
-/* TABLET AND MOBILE */
+.education-label {
+    display: inline-block;
+    color: #b5ff36;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 22px;
+}
 
-@media (max-width: 900px) {
+.education-card h3 {
+    color: #ffffff;
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.education-institute {
+    color: #d0d5dc;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.education-description {
+    color: #a8afb9;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.education-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #c5d0b5;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #b5ff36;
+    box-shadow: 0 0 8px rgba(181, 255, 54, 0.5);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
     .education-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -420,6 +455,11 @@
 @media (max-width: 600px) {
     .education-grid {
         grid-template-columns: 1fr;
+    }
+
+    .education-card {
+        min-height: auto;
+        padding: 25px;
     }
 }
 
@@ -806,51 +846,60 @@
     </section>
     
 
+
 <section id="certifications" class="section">
     <div class="container">
 
-        <h2>Education & <span>Learning</span></h2>
+        <h2>Education & <span>Professional Development</span></h2>
 
         <div class="education-grid">
 
-            <!-- Education Card 1 -->
             <div class="education-card">
-                <div class="education-icon">🎓</div>
+                <span class="education-label">POSTGRADUATE PROGRAM</span>
                 <h3>Master's in Data Science with AI</h3>
-                <p><strong>IT Vedant</strong></p>
-                <p>
-                    Learning Python, SQL, Data Analytics,
+                <p class="education-institute">IT Vedant</p>
+                <p class="education-description">
+                    Specialized learning in Python, SQL, Data Analytics,
                     Machine Learning and Artificial Intelligence.
                 </p>
-                <span class="education-status">Currently Pursuing</span>
+                <span class="education-status">
+                    <span class="status-dot"></span>
+                    Currently Pursuing
+                </span>
             </div>
 
-            <!-- Education Card 2 -->
             <div class="education-card">
-                <div class="education-icon">💻</div>
+                <span class="education-label">PROFESSIONAL EXPERIENCE</span>
                 <h3>Software Engineering</h3>
-                <p><strong>Professional Experience</strong></p>
-                <p>
+                <p class="education-institute">Lionbridge Technologies</p>
+                <p class="education-description">
                     3+ years of enterprise application development
-                    experience using C#, .NET and SQL.
+                    experience using C#, .NET, SQL and Agile methodologies.
                 </p>
-                <span class="education-status">2023 – Present</span>
+                <span class="education-status">
+                    <span class="status-dot"></span>
+                    August 2023 – Present
+                </span>
             </div>
 
-            <!-- Education Card 3 -->
             <div class="education-card">
-                <div class="education-icon">🚀</div>
+                <span class="education-label">CONTINUOUS LEARNING</span>
                 <h3>Technical Skills Development</h3>
-                <p>
-                    Python, Pandas, NumPy, SQL, Power BI,
-                    Tableau and Machine Learning.
+                <p class="education-institute">Data Science & Technology</p>
+                <p class="education-description">
+                    Developing practical skills in Python, Pandas, NumPy,
+                    MySQL, Power BI, Tableau and Machine Learning.
                 </p>
-                <span class="education-status">Continuous Learning</span>
+                <span class="education-status">
+                    <span class="status-dot"></span>
+                    Ongoing Learning
+                </span>
             </div>
 
         </div>
     </div>
 </section>
+
 
 
 <!-- CONTACT -->
