@@ -353,38 +353,76 @@
     color: #ffffff;
 }
 
-        /* Education Section */
+        
+/* EDUCATION SECTION */
+
 .education-grid {
-    display: grid !important;
-    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-    gap: 20px !important;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
     max-width: 1200px;
-    margin: auto;
+    margin: 35px auto 0;
     align-items: stretch;
 }
 
 .education-card {
-    min-height: 220px;
+    background: #12161b;
+    border: 1px solid #292e35;
+    border-radius: 18px;
+    padding: 25px;
+    min-height: 260px;
     height: auto;
-    padding: 22px;
-}
-
-@media (max-width: 768px) {
-    .education-grid {
-        grid-template-columns: 1fr !important;
-    }
-    
-}
-        .education-card {
     transition: all 0.3s ease;
     cursor: pointer;
 }
 
+.education-card h3 {
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.education-card p {
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.education-icon {
+    font-size: 32px;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+}
+
+.education-status {
+    display: inline-block;
+    color: #b5ff36;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
 .education-card:hover {
     transform: translateY(-8px);
-    border: 1px solid #b5ff36;
+    border-color: #b5ff36;
     box-shadow: 0 10px 25px rgba(181, 255, 54, 0.18);
 }
+
+.education-card:hover .education-icon {
+    transform: scale(1.15);
+}
+
+/* TABLET AND MOBILE */
+
+@media (max-width: 900px) {
+    .education-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .education-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 
         /* CONTACT */
 
@@ -767,45 +805,53 @@
 
     </section>
     
+
 <section id="certifications" class="section">
     <div class="container">
 
-        <h2>Education & <span>Professional Development</span></h2>
+        <h2>Education & <span>Learning</span></h2>
 
         <div class="education-grid">
-            <div class="education-card">    
+
+            <!-- Education Card 1 -->
+            <div class="education-card">
+                <div class="education-icon">🎓</div>
                 <h3>Master's in Data Science with AI</h3>
                 <p><strong>IT Vedant</strong></p>
                 <p>
                     Learning Python, SQL, Data Analytics,
                     Machine Learning and Artificial Intelligence.
                 </p>
-                <span>Currently Pursuing</span>
+                <span class="education-status">Currently Pursuing</span>
             </div>
 
-           <div class="education-card">    
+            <!-- Education Card 2 -->
+            <div class="education-card">
+                <div class="education-icon">💻</div>
                 <h3>Software Engineering</h3>
                 <p><strong>Professional Experience</strong></p>
                 <p>
-                    3+ years of enterprise application
-                    development experience using C#,
-                    .NET and SQL.
+                    3+ years of enterprise application development
+                    experience using C#, .NET and SQL.
                 </p>
-                <span>2023 – Present</span>
+                <span class="education-status">2023 – Present</span>
             </div>
 
-           <div class="education-card">    
+            <!-- Education Card 3 -->
+            <div class="education-card">
+                <div class="education-icon">🚀</div>
                 <h3>Technical Skills Development</h3>
                 <p>
-                    Python, Pandas, NumPy, SQL,
-                    Power BI, Tableau and Machine Learning.
+                    Python, Pandas, NumPy, SQL, Power BI,
+                    Tableau and Machine Learning.
                 </p>
-                <span>Continuous Learning</span>
+                <span class="education-status">Continuous Learning</span>
             </div>
 
         </div>
     </div>
 </section>
+
 
 <!-- CONTACT -->
 
